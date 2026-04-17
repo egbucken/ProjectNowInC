@@ -23,7 +23,7 @@ int main() {
         hex = askForHex();
         if (hex == 'Q') break; // Q for quit of course, HAS TO BE UPPERCASE!
         int value = translateToDecimal(hex);
-        printf("Your hex charachter in decimal is: %d\n", value); 
+        printf("The hex charachter in decimal: %d\n", value); 
         for (int i = 3; i >= 0; i--) {
             if (value & (1 << i)) {
                 printf("%d", 1);
